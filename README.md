@@ -2,7 +2,7 @@
 
 A machine learning project that predicts whether a loan application will be **approved** or **rejected**, with a Streamlit web app.
 
-**Best model:** Random Forest · **Test accuracy:** 91.89% · **ROC-AUC:** 0.964
+**Best model:** Random Forest · **Test accuracy:** 91.89% ·
 
 ## explanation
 
